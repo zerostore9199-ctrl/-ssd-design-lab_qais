@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="C5RBs43oDa-KdzZeNtuy" name="Page-1">
+    <mxGraphModel dx="682" dy="445" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="st" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;html=1;" value="Student" vertex="1">
+          <mxGeometry height="138" width="170" x="80" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="st_a1" parent="st" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;html=1;" value="Student Number" vertex="1">
+          <mxGeometry height="26" width="170" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="st_a2" parent="st" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;html=1;" value="Average Mark" vertex="1">
+          <mxGeometry height="26" width="170" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="st_l" parent="st" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="8" width="170" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="st_m1" parent="st" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;html=1;fontStyle=4;" value="Is Eligible To Enroll" vertex="1">
+          <mxGeometry height="26" width="170" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="st_m2" parent="st" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;html=1;" value="Get Seminars Taken" vertex="1">
+          <mxGeometry height="26" width="170" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="co" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;html=1;" value="Course" vertex="1">
+          <mxGeometry height="138" width="170" x="440" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="co_a1" parent="co" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;html=1;" value="Course Code" vertex="1">
+          <mxGeometry height="26" width="170" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="co_a2" parent="co" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;html=1;" value="Title" vertex="1">
+          <mxGeometry height="26" width="170" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="co_l" parent="co" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="8" width="170" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="co_m1" parent="co" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;html=1;" value="Add Student" vertex="1">
+          <mxGeometry height="26" width="170" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="co_m2" parent="co" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;html=1;" value="Get Enrolled Count" vertex="1">
+          <mxGeometry height="26" width="170" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="as" edge="1" parent="1" source="st" style="endArrow=none;html=1;" target="co" value="registers for">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" parent="1" style="text;html=1;align=center;" value="0..*" vertex="1">
+          <mxGeometry height="20" width="40" x="255" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="m2" parent="1" style="text;html=1;align=center;" value="1..*" vertex="1">
+          <mxGeometry height="20" width="40" x="395" y="125" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
