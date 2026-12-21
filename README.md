@@ -4,15 +4,14 @@ This repository contains version-controlled UML design artefacts for a simple Co
 
 ## Repository structure
 - `docs/` — system overview and documentation index
-- `uml/` — editable diagrams.net UML source files
-- `reviews/` — UML validation checklist, diagram exports, and tool evaluation
+- `uml/` — editable diagrams.net UML source files and the available Class diagram PNG
+- `reviews/` — UML validation checklist and tool evaluation
 - `adr/` — architecture decision records
 - `CHANGELOG.md` — document revision history
 
 ## UML diagrams
 - [Use Case source](uml/UseCase.drawio)
 - [Class diagram source](uml/Class.drawio)
-- [Use Case PNG](reviews/UseCase.png)
-- [Class PNG](reviews/Class.png)
+- [Class diagram PNG](uml/Class.png)
 
 Open the `.drawio` files with [diagrams.net](https://app.diagrams.net/) to edit them.
